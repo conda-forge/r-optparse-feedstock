@@ -1,4 +1,4 @@
-{% set version = "1.8.2" %}
+{% set version = "1.9.1" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -9,7 +9,7 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/optparse_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/optparse/optparse_{{ version }}.tar.gz
-  sha256: 281d862ece19bf2815e04449779d339e4f108b7a08d69ae7942b47a1592d98ff
+  sha256: 3dd05dea32eb68d413aadd2aea465ce9829669b29b6cb4beae11333a0063bb1f
 
 build:
   number: 0
